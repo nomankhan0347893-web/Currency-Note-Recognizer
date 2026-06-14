@@ -293,9 +293,9 @@ This project uses **ResNet50 Transfer Learning** to classify currency notes.
 - Pillow
 """)
 
-# =====================================
+
 # FOOTER
-# =====================================
+
 st.markdown("""
 <div class="footer">
 
