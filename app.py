@@ -309,7 +309,7 @@ st.markdown("""
 🔗 LinkedIn
 </a>
 
-<a href="https://github.com/YOUR_GITHUB" target="_blank">
+<a href="https://github.com/nomankhan0347893-web/Currency-Note-Recognizer" target="_blank">
 💻 GitHub
 </a>
 
