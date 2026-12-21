@@ -4,7 +4,7 @@ Classifies a banknote photo as Afghan afghani or Pakistani rupee. The app report
 
 ## Live Demo
 
-No public demo was verified. Use the local steps below.
+[Open the demo listed on the portfolio](https://currencynoterecongnizer.streamlit.app/).
 
 ## Tech Stack
 
